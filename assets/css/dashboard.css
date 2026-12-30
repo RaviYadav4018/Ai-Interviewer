@@ -1,0 +1,325 @@
+body:has(.dashboard-scope-marker) {
+    background: #f8fafc;
+    color: #0f172a;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stAppViewContainer"],
+body:has(.dashboard-scope-marker) [data-testid="stMain"],
+body:has(.dashboard-scope-marker) .stApp {
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stMainBlockContainer"] {
+    max-width: 1120px;
+    padding: 18px 30px 64px;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stSidebar"],
+body:has(.dashboard-scope-marker) [data-testid="stSidebarCollapsedControl"],
+body:has(.dashboard-scope-marker) [data-testid="stHeader"] {
+    display: none;
+}
+
+body:has(.dashboard-scope-marker) .dashboard-scope-marker {
+    height: 0;
+    overflow: hidden;
+}
+
+body:has(.dashboard-scope-marker) h1,
+body:has(.dashboard-scope-marker) h2,
+body:has(.dashboard-scope-marker) h3,
+body:has(.dashboard-scope-marker) h4 {
+    color: #0f172a;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    letter-spacing: -0.035em;
+}
+
+body:has(.dashboard-scope-marker) p,
+body:has(.dashboard-scope-marker) label,
+body:has(.dashboard-scope-marker) [data-testid="stCaptionContainer"] {
+    color: #475569;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stHorizontalBlock"]:has(.dashboard-brand) {
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.04);
+    margin-bottom: 30px;
+    padding: 12px 16px;
+}
+
+body:has(.dashboard-scope-marker) .dashboard-brand {
+    align-items: center;
+    color: #0f172a;
+    display: flex;
+    font-size: 15px;
+    font-weight: 750;
+    gap: 10px;
+    letter-spacing: -0.03em;
+    min-height: 42px;
+    white-space: nowrap;
+}
+
+body:has(.dashboard-scope-marker) .dashboard-logo {
+    align-items: center;
+    background: #2563eb;
+    border-radius: 10px;
+    color: #fff;
+    display: inline-flex;
+    height: 36px;
+    justify-content: center;
+    width: 36px;
+}
+
+body:has(.dashboard-scope-marker) .dashboard-account {
+    align-items: center;
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 999px;
+    color: #1d4ed8;
+    display: flex;
+    font-size: 12px;
+    font-weight: 650;
+    justify-content: center;
+    min-height: 38px;
+    overflow: hidden;
+    padding: 0 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+body:has(.dashboard-scope-marker) div[data-testid="stButton"] > button,
+body:has(.dashboard-scope-marker) div[data-testid="stFormSubmitButton"] > button,
+body:has(.dashboard-scope-marker) div[data-testid="stLinkButton"] > a {
+    background: #2563eb;
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+    color: #fff;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px;
+    font-weight: 650;
+    min-height: 42px;
+    transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+body:has(.dashboard-scope-marker) div[data-testid="stButton"] > button:hover,
+body:has(.dashboard-scope-marker) div[data-testid="stFormSubmitButton"] > button:hover,
+body:has(.dashboard-scope-marker) div[data-testid="stLinkButton"] > a:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    box-shadow: 0 5px 14px rgba(37, 99, 235, 0.16);
+    color: #fff;
+}
+
+body:has(.dashboard-scope-marker) .st-key-dashboard_home button,
+body:has(.dashboard-scope-marker) .st-key-dashboard_reset button,
+body:has(.dashboard-scope-marker) .st-key-dashboard_signout button {
+    background: #fff;
+    border-color: #cbd5e1;
+    color: #1d4ed8;
+    font-size: 12px;
+    min-height: 38px;
+    padding: 0 9px;
+}
+
+body:has(.dashboard-scope-marker) .st-key-dashboard_home button:hover,
+body:has(.dashboard-scope-marker) .st-key-dashboard_reset button:hover,
+body:has(.dashboard-scope-marker) .st-key-dashboard_signout button:hover {
+    background: #eff6ff;
+    border-color: #93c5fd;
+    color: #1d4ed8;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stChatMessage"] {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.035);
+    margin: 10px 0;
+    padding: 16px 18px;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stChatMessage"] p {
+    color: #1e293b;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stChatMessage"] img {
+    border: 1px solid #dbeafe;
+    border-radius: 50%;
+}
+
+body:has(.dashboard-scope-marker) .ram-typing {
+    align-items: center;
+    color: #64748b;
+    display: inline-flex;
+    font-size: 13px;
+    gap: 8px;
+}
+
+body:has(.dashboard-scope-marker) .ram-typing-dots {
+    align-items: center;
+    display: inline-flex;
+    gap: 3px;
+}
+
+body:has(.dashboard-scope-marker) .ram-typing-dots i {
+    animation: ram-typing 900ms ease-in-out infinite;
+    background: #3b82f6;
+    border-radius: 50%;
+    height: 5px;
+    width: 5px;
+}
+
+body:has(.dashboard-scope-marker) .ram-typing-dots i:nth-child(2) {
+    animation-delay: 130ms;
+}
+
+body:has(.dashboard-scope-marker) .ram-typing-dots i:nth-child(3) {
+    animation-delay: 260ms;
+}
+
+@keyframes ram-typing {
+    0%, 60%, 100% { opacity: 0.35; transform: translateY(0); }
+    30% { opacity: 1; transform: translateY(-3px); }
+}
+
+body:has(.dashboard-scope-marker) div[data-testid="stChatInput"] textarea,
+body:has(.dashboard-scope-marker) div[data-testid="stTextArea"] textarea,
+body:has(.dashboard-scope-marker) div[data-testid="stTextInput"] input {
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    color: #0f172a;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stBottom"],
+body:has(.dashboard-scope-marker) [data-testid="stBottomBlockContainer"] {
+    background: #f8fafc !important;
+    background-image: none !important;
+    border-top: 1px solid #e2e8f0;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stBottom"] > div {
+    background: #f8fafc !important;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stChatInput"] > div {
+    background: #fff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stChatInput"] > div:focus-within {
+    border-color: #2563eb !important;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stChatInput"] textarea::placeholder {
+    color: #64748b !important;
+    opacity: 1 !important;
+}
+
+body:has(.dashboard-scope-marker) div[data-testid="stChatInput"] textarea:focus,
+body:has(.dashboard-scope-marker) div[data-testid="stTextArea"] textarea:focus,
+body:has(.dashboard-scope-marker) div[data-testid="stTextInput"] input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.14);
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stFileUploader"] section {
+    background: #fff;
+    border: 1px dashed #93c5fd;
+    border-radius: 12px;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stMetric"] {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stMetricValue"] {
+    color: #2563eb;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stExpander"] {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+body:has(.dashboard-scope-marker) [data-testid="stChatInput"] button {
+    color: #2563eb;
+}
+
+body:has(.dashboard-scope-marker) button:focus-visible,
+body:has(.dashboard-scope-marker) a:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+    body:has(.dashboard-scope-marker) [data-testid="stMainBlockContainer"] {
+        padding: 12px 20px 48px;
+    }
+
+    body:has(.dashboard-scope-marker) [data-testid="stHorizontalBlock"]:has(.dashboard-brand) {
+        padding: 10px;
+    }
+
+    body:has(.dashboard-scope-marker) [data-testid="stHorizontalBlock"]:has(.dashboard-brand) {
+        display: grid;
+        gap: 8px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body:has(.dashboard-scope-marker) [data-testid="stHorizontalBlock"]:has(.dashboard-brand) > [data-testid="column"] {
+        flex: initial !important;
+        min-width: 0;
+        width: auto !important;
+    }
+
+    body:has(.dashboard-scope-marker) .dashboard-brand {
+        grid-column: 1 / -1;
+    }
+
+    body:has(.dashboard-scope-marker) .dashboard-account {
+        font-size: 11px;
+        padding: 0 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    body:has(.dashboard-scope-marker) [data-testid="stMainBlockContainer"] {
+        padding: 10px 14px 40px;
+    }
+
+    body:has(.dashboard-scope-marker) .dashboard-brand {
+        font-size: 13px;
+    }
+
+    body:has(.dashboard-scope-marker) [data-testid="stChatMessage"] {
+        padding: 12px;
+    }
+
+    body:has(.dashboard-scope-marker) [data-testid="stHorizontalBlock"]:has(.dashboard-brand) {
+        margin-bottom: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body:has(.dashboard-scope-marker) *,
+    body:has(.dashboard-scope-marker) *:before,
+    body:has(.dashboard-scope-marker) *:after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
