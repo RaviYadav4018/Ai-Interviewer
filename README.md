@@ -4,7 +4,7 @@ Practise a job interview with an AI video interviewer, or by typing your answers
 
 ## 🚀 Live Demo
 
-👉 [Try AI Interviewer](YOUR-LIVE-LINK)
+👉 [Try AI Interviewer](https://ravi-ai-interviewer.streamlit.app/)
 
 ## Features
 
